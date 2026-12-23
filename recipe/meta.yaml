@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "boario" %}
-{% set version = "0.7.4" %}
+{% set version = "0.7.5" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/boario-{{ version }}.tar.gz
-  sha256: 4bb4059b10f473f584297a0b537b466a9509bdb628c435eea1379cbd2c263ed8
+  sha256: d3162c4aaeefe1348f816fbaf807f3a57142d0d56a9b3598e375dbb6115afff9
 
 build:
   noarch: python
